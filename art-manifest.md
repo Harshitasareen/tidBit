@@ -1,3 +1,7 @@
+# Tidbit art manifest (felt look, first pass)
+
+In this repo under public/art/. Not yet redrawn: greens, soda, rice/flour/sugar, frozen, whey, pepper.
+
 | path | sha1 | size (bytes) |
 |---|---|---|
 | public/art/food/apple.png | 6900d259f3b9993b2087eefb32d51965f760db0d | 154428 |
@@ -31,8 +35,8 @@
 | public/art/food/tomato.png | 79b48299491320e6903954b62b2915d0ac29e21c | 156547 |
 | public/art/food/whey.png | abd52620252dda17a85fda592b854a7959cdabed | 105651 |
 | public/art/food/yogurt.png | 8a12e54cca0306c2570fb58846d89d549932f2de | 102722 |
-| public/art/art/cupboard.png | 44e185683008adc8c78238a66a018e3b9dc1fe86 | 758462 |
-| public/art/art/door-bottom.png | 8c357fef97c127ec998a61bb7de888c426766c72 | 431637 |
-| public/art/art/door-top.png | a2eedc3d7dce4a07d5322a03838652127f8fb53c | 365665 |
-| public/art/art/fridge-closed.png | 9d113950489d6dc6f345e58ed063c9981635e4c4 | 796805 |
-| public/art/art/fridge-inside.png | 9ad2dc980059595e50c91456851903c1cab97c37 | 820499 |
+| public/art/cupboard.png | 44e185683008adc8c78238a66a018e3b9dc1fe86 | 758462 |
+| public/art/door-bottom.png | 8c357fef97c127ec998a61bb7de888c426766c72 | 431637 |
+| public/art/door-top.png | a2eedc3d7dce4a07d5322a03838652127f8fb53c | 365665 |
+| public/art/fridge-closed.png | 9d113950489d6dc6f345e58ed063c9981635e4c4 | 796805 |
+| public/art/fridge-inside.png | 9ad2dc980059595e50c91456851903c1cab97c37 | 820499 |
